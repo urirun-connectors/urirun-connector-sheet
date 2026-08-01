@@ -6,7 +6,8 @@ import urirun_connector_sheet.core as c
 def test_bindings_valid():
     b = c.urirun_bindings()
     assert set(b["bindings"]) == {
-        "sheet://host/file/query/read", "sheet://host/file/command/write", "sheet://host/file/query/info"}
+        "sheet://host/doctor/query/report", "sheet://host/file/query/read",
+        "sheet://host/file/command/write", "sheet://host/file/query/info"}
 
 
 def test_csv_round_trip(tmp_path):

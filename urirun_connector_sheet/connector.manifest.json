@@ -33,6 +33,7 @@
     "github": "https://github.com/if-uri"
   },
   "routes": [
+    "sheet://host/doctor/query/report",
     "sheet://host/file/command/write",
     "sheet://host/file/query/info",
     "sheet://host/file/query/read"
