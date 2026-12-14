@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:456bdd9b4912683862cb29505110e6029352add48a2269ddbc6dc568e6e7872b",
+      "effects": [
+        "read"
+      ],
+      "id": "sheet://host/doctor/query/report",
+      "scheme": "sheet",
+      "source_id": "SHEET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sheet/connector.manifest.json",
+      "uri": "sheet://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:456bdd9b4912683862cb29505110e6029352add48a2269ddbc6dc568e6e7872b",
+      "effects": [
+        "write"
+      ],
+      "id": "sheet://host/file/command/write",
+      "scheme": "sheet",
+      "source_id": "SHEET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sheet/connector.manifest.json",
+      "uri": "sheet://host/file/command/write"
+    },
+    {
+      "content_sha256": "sha256:456bdd9b4912683862cb29505110e6029352add48a2269ddbc6dc568e6e7872b",
+      "effects": [
+        "read"
+      ],
+      "id": "sheet://host/file/query/info",
+      "scheme": "sheet",
+      "source_id": "SHEET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sheet/connector.manifest.json",
+      "uri": "sheet://host/file/query/info"
+    },
+    {
+      "content_sha256": "sha256:456bdd9b4912683862cb29505110e6029352add48a2269ddbc6dc568e6e7872b",
+      "effects": [
+        "read"
+      ],
+      "id": "sheet://host/file/query/read",
+      "scheme": "sheet",
+      "source_id": "SHEET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_sheet/connector.manifest.json",
+      "uri": "sheet://host/file/query/read"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SHEET_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_sheet/connector.registry.policy",
+  "spec_sha256": "sha256:e8512f031acb42e88eff719b106b0d2a6bd402e1ead2b7894913223b84cc1443",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
